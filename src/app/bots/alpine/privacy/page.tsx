@@ -7,13 +7,12 @@ export const metadata: Metadata = {
 export default function Privacy() {
   return (
     <div className="legal">
-      <div className="legal-header">
-        <h1 className="title">Privacy Policy for Alpine Bot</h1>
-        <div className="legal-date">
-          <p>Effective: 2026-11-15</p>
-          <p>Last Updated: 2026-11-13</p>
-        </div>
+      <h1 className="title">Privacy Policy for Alpine Bot</h1>
+      <div className="date">
+        <p>Effective: 2026-11-15</p>
+        <p>Last Updated: 2026-11-13</p>
       </div>
+
       <hr />
       <p>
         This Privacy Policy explains how Alpine (the "Bot," "Application," or "App"), operated by

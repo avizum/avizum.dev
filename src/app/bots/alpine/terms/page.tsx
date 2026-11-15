@@ -8,13 +8,12 @@ export const metadata: Metadata = {
 export default function Terms() {
   return (
     <div className="legal">
-      <div className="legal-header">
-        <h1 className="title">Terms of Service for Alpine Bot</h1>
-        <div className="legal-date">
-          <p>Effective: 2026-11-15</p>
-          <p>Last Updated: 2026-11-13</p>
-        </div>
+      <h1 className="title">Terms of Service for Alpine Bot</h1>
+      <div className="date">
+        <p>Effective: 2026-11-15</p>
+        <p>Last Updated: 2026-11-13</p>
       </div>
+
       <hr />
       <p>
         These Terms of Service (the "Terms") govern your access to and use of Alpine (The "Bot,"
