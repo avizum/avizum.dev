@@ -66,3 +66,15 @@
   font-size: 0.85rem;
   color: var(--text-secondary);
 }
+
+.region {
+  margin: 0 0 2rem 0;
+}
+.region ul {
+  columns: 15rem;
+  margin: 0.25rem;
+}
+.region ul li {
+  padding: 0.35rem 0;
+  break-inside: avoid;
+}
