@@ -20,8 +20,8 @@ export default function Page() {
         </li>
         <li>Click "Add a time zone..."</li>
         <li>
-          Choose a time zone below, or enter a custom UTC offset in the form of ±HH:MM (ex. -08:00
-          for Pacific Standard Time)
+          Choose a time zone below, or enter a custom UTC offset in the form of <code>±HH:MM</code>{" "}
+          (ex. <code>-08:00</code> for Pacific Standard Time)
         </li>
         <li>Choose a time format</li>
         <li>Check the box if you want it to be your default time zone</li>
@@ -38,7 +38,9 @@ export default function Page() {
             <h3>{label}</h3>
             <ul>
               {zones.map((zone) => (
-                <li key={zone}>{zone}</li>
+                <li key={zone}>
+                  <code>{zone}</code>
+                </li>
               ))}
             </ul>
           </div>
@@ -54,21 +56,25 @@ export default function Page() {
         <p>The following entries may not behave as expected:</p>
         <ul>
           <li>
-            Time zones beginning with Etc/ are reversed: The sign is reversed, so Etc/GMT+5 means
-            UTC-5, not UTC+5. These time zones are also constant, so they don't change for daylight
-            saving. For a constant offset, use "±HH:MM" when configuring a time zone.
+            Time zones beginning with Etc/ are reversed: The sign is reversed, so{" "}
+            <code>Etc/GMT+5</code> means <code>UTC-5</code>, not <code>UTC-5</code>. These time
+            zones are also constant, so they don't change for daylight saving. For a constant
+            offset, use <code>±HH:MM</code> when configuring a time zone.
           </li>
           <li>
-            Short names like EST, MST, or HST: These zones follow older conventions. Some may or may
-            not follow daylight savings. For US Eastern time, you'll want to use a city on the US
-            East coast; like America/New_York, not EST.
+            Short names like <code>EST</code>, <code>EST</code>, or <code>EST</code>: These zones
+            follow older conventions. Some may or may not follow daylight savings. For US Eastern
+            time, you'll want to use a city on the US East coast; like <code>America/New_York</code>
+            , not <code>EST</code>.
           </li>
         </ul>
         Here are the legacy time zones:
         <div className="region">
           <ul>
             {legacy.map((zone) => (
-              <li key={zone}>{zone}</li>
+              <li key={zone}>
+                <code>{zone}</code>
+              </li>
             ))}
           </ul>
         </div>
