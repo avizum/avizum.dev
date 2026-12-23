@@ -62,7 +62,7 @@ export default function Page() {
             offset, use <code>±HH:MM</code> when configuring a time zone.
           </li>
           <li>
-            Short names like <code>EST</code>, <code>EST</code>, or <code>EST</code>: These zones
+            Short names like <code>EST</code>, <code>MST</code>, or <code>HST</code>: These zones
             follow older conventions. Some may or may not follow daylight savings. For US Eastern
             time, you'll want to use a city on the US East coast; like <code>America/New_York</code>
             , not <code>EST</code>.
