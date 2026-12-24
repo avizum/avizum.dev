@@ -145,8 +145,8 @@ export default function Privacy() {
       <ul>
         <li>
           Discord Support Server:{" "}
-          <a href="https://discord.gg/muTVFgDvKf" target="_blank" rel="noreferrer noopener">
-            discord.gg/muTVFgDvKf
+          <a href="https://discord.gg/hWhGQ4QHE9" target="_blank" rel="noreferrer noopener">
+            discord.gg/hWhGQ4QHE9
           </a>
         </li>
         <li>
