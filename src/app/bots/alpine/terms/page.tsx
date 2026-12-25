@@ -92,7 +92,8 @@ export default function Terms() {
       </ul>
       <h2 id="data-privacy">Data Collection and Privacy</h2>
       <p>
-        Our collection and use of data is described in our <Link href="/">Privacy Policy</Link>.
+        Our collection and use of data is described in our{" "}
+        <Link href="/alpine/privacy">Privacy Policy</Link>.
       </p>
       <p>
         We collect and store only what is necessary for the App's features to function. This may
